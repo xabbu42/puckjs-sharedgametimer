@@ -263,8 +263,6 @@ function onInit() {
 		NRF.setAdvertising({},{name: DEVICE_NAME});
 	PLAYER_SEAT = settings.PLAYER_SEAT || "";
 }
-
-}
 Puck.on('field', function(m) {
 	if (m.state) {
 		mag();
